@@ -1,0 +1,23 @@
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import './App.css';
+import {ROUTES} from "./const.ts"
+import HomePage from './pages/HomePage.tsx'
+import QuizPage from './pages/QuizPage.tsx'
+import ResultPage from './pages/ResultPage.tsx'
+
+function App() {
+  return(
+    <BrowserRouter>
+      <Routes>
+        <Route path={ROUTES.HOME} element={<HomePage/>}/>
+        <Route path={ROUTES.QUIZ} element={<QuizPage/>}/>
+        <Route path={ROUTES.RESULT} element={<ResultPage/>}/>
+      </Routes>
+    </BrowserRouter>
+  )
+};
+
+
+
+export default App;
+
