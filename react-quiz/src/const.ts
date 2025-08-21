@@ -9,3 +9,4 @@ export const ROUTES:ROUTES = {
     QUIZ:'/quiz',
     RESULT:'/result'
 }
+
